@@ -14,6 +14,18 @@ I work across the stack, from systems programming and embedded firmware to deskt
 
 ---
 
+## Engineering Software
+
+Software developed for professional renewable energy design, CAD automation and geospatial engineering workflows. Source repositories are private.
+
+| Project | About |
+|---|---|
+| **UTU PV** | Utility-scale solar layout automation platform supporting fixed-tilt and single-axis tracker configurations, computational geometry, exclusion-aware placement, hardware-accelerated 3D previews, persistent drawing metadata and automated capacity reporting.<br><br>![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white) ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white) ![AutoCAD](https://img.shields.io/badge/AutoCAD-E8210A?style=flat&logo=autodesk&logoColor=white) ![WPF](https://img.shields.io/badge/WPF-512BD4?style=flat) ![DirectX](https://img.shields.io/badge/DirectX-107C10?style=flat) |
+| **UTU Constraints** | Geospatial constraints processing and CAD automation platform, integrating environmental and infrastructure datasets into engineering design workflows.<br><br>![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white) ![AutoCAD](https://img.shields.io/badge/AutoCAD-E8210A?style=flat&logo=autodesk&logoColor=white) ![WPF](https://img.shields.io/badge/WPF-512BD4?style=flat) |
+| **UTU QA** | Computer vision-based engineering drawing comparison tool, identifying and isolating changes between drawing revisions through image processing and an interactive desktop review interface.<br><br>![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white) ![PyMuPDF](https://img.shields.io/badge/PyMuPDF-555555?style=flat) |
+| **Geospatial Processing Toolkit** | A collection of geospatial processing utilities covering vector tile decoding, raster processing, coordinate reference system transformations, geodatabase extraction and DXF generation.<br><br>![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white) ![GDAL](https://img.shields.io/badge/GDAL-5CAE58?style=flat) ![NetTopologySuite](https://img.shields.io/badge/NetTopologySuite-555555?style=flat) |
+| **Centroid Extractor** | Batch CAD drawing analysis, spatial coordinate extraction, site classification and matching against the UK Renewable Energy Planning Database (REPD).<br><br>![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white) ![AutoCAD](https://img.shields.io/badge/AutoCAD-E8210A?style=flat&logo=autodesk&logoColor=white) |
+
 ## RuneLite Plugins
 
 Published on the [RuneLite Plugin Hub](https://runelite.net/plugin-hub), extending the Old School RuneScape client with quality-of-life improvements and visual customisation.
@@ -22,30 +34,25 @@ Published on the [RuneLite Plugin Hub](https://runelite.net/plugin-hub), extendi
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="33%" valign="top" align="center">
 
-#### [Right Click Styler](https://github.com/nuageuk/right-click-styler)
+#### [Right Click Styler](https://github.com/nuageuk/right-click-styler) &nbsp;&nbsp;&nbsp; [![Installs](https://img.shields.io/endpoint?url=https://api.runelite.net/pluginhub/shields/installs/plugin/right-click-styler)](https://runelite.net/plugin-hub/show/right-click-styler)
 
-[![Installs](https://img.shields.io/endpoint?url=https://api.runelite.net/pluginhub/shields/installs/plugin/right-click-styler)](https://runelite.net/plugin-hub/show/right-click-styler)
+Custom themes, colours, fonts and hover effects for right-click menus, nested submenus and mouse tooltips. Implements custom rendering around client API limitations, with safe native fallback.
 
-Custom themes, colours, fonts and hover effects for right-click menus, nested submenus and mouse tooltips. Implements custom rendering around client API limitations, with safe native fallback. Featured in a community showcase.
-
+Includes Mouse Tooltips integration. Featured in a community showcase.
 
 </td>
-<td width="33%" valign="top">
+<td width="33%" valign="top" align="center">
 
-#### [Bank Recall](https://github.com/nuageuk/bank-recall)
-
-[![Installs](https://img.shields.io/endpoint?url=https://api.runelite.net/pluginhub/shields/installs/plugin/bank-recall)](https://runelite.net/plugin-hub/show/bank-recall)
+#### [Bank Recall](https://github.com/nuageuk/bank-recall) &nbsp;&nbsp;&nbsp; [![Installs](https://img.shields.io/endpoint?url=https://api.runelite.net/pluginhub/shields/installs/plugin/bank-recall)](https://runelite.net/plugin-hub/show/bank-recall)
 
 Remembers deposited inventory and equipment, with dynamic item highlighting, quantity reconciliation and a dedicated Recall interface. Integrates with existing bank plugins.
 
 </td>
-<td width="33%" valign="top">
+<td width="33%" valign="top" align="center">
 
-#### [Inventory Animations](https://github.com/nuageuk/inventory-animations)
-
-[![Installs](https://img.shields.io/endpoint?url=https://api.runelite.net/pluginhub/shields/installs/plugin/inventory-animations)](https://runelite.net/plugin-hub/show/inventory-animations)
+#### [Inventory Animations](https://github.com/nuageuk/inventory-animations) &nbsp;&nbsp;&nbsp; [![Installs](https://img.shields.io/endpoint?url=https://api.runelite.net/pluginhub/shields/installs/plugin/inventory-animations)](https://runelite.net/plugin-hub/show/inventory-animations)
 
 Customisable inventory and equipment animations, including fades, scaling, stack quantity pulses, gear transitions and potion-draining effects. Preserves native interactions and gameplay responsiveness.
 
@@ -61,18 +68,6 @@ Customisable inventory and equipment animations, including fades, scaling, stack
 | **[asciiwhatudidthere](https://github.com/nuageuk/asciiwhatudidthere)** | A real-time ASCII-art renderer for webcam feeds and 3D scenes, with client-side background segmentation and configurable rendering.<br>[Live demo](https://nuageuk.github.io/asciiwhatudidthere/)<br><br>![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat&logo=three.js&logoColor=white) ![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat&logo=google&logoColor=white) |
 | **[MatchX](https://github.com/nuageuk/MatchX)** | A free AutoCAD plugin that extends MATCHPROP, enabling entity property matching across layouts and Model/Paper Space, with interactive paint mode and undo support.<br><br>![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white) ![.NET 8](https://img.shields.io/badge/.NET%208-512BD4?style=flat&logo=dotnet&logoColor=white) ![AutoCAD](https://img.shields.io/badge/AutoCAD-E8210A?style=flat&logo=autodesk&logoColor=white) |
 | **[FaveDex](https://github.com/nuageuk/FaveDex)** | A live Pokémon popularity tracker with real-time leaderboards, per-Pokémon profile pages and geographical voting data.<br>[Live application](https://favedex.vercel.app/)<br><br>![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) |
-
-## Engineering Software
-
-Software developed for professional renewable energy design, CAD automation and geospatial engineering workflows. Source repositories are private.
-
-| Project | About |
-|---|---|
-| **UTU PV** | Utility-scale solar layout automation platform supporting fixed-tilt and single-axis tracker configurations, computational geometry, exclusion-aware placement, hardware-accelerated 3D previews, persistent drawing metadata and automated capacity reporting.<br><br>![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white) ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white) ![AutoCAD](https://img.shields.io/badge/AutoCAD-E8210A?style=flat&logo=autodesk&logoColor=white) ![WPF](https://img.shields.io/badge/WPF-512BD4?style=flat) ![DirectX](https://img.shields.io/badge/DirectX-107C10?style=flat) |
-| **UTU Constraints** | Geospatial constraints processing and CAD automation platform, integrating environmental and infrastructure datasets into engineering design workflows.<br><br>![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white) ![AutoCAD](https://img.shields.io/badge/AutoCAD-E8210A?style=flat&logo=autodesk&logoColor=white) ![WPF](https://img.shields.io/badge/WPF-512BD4?style=flat) |
-| **UTU QA** | Computer vision-based engineering drawing comparison tool, identifying and isolating changes between drawing revisions through image processing and an interactive desktop review interface.<br><br>![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white) ![PyMuPDF](https://img.shields.io/badge/PyMuPDF-555555?style=flat) |
-| **Geospatial Processing Toolkit** | A collection of geospatial processing utilities covering vector tile decoding, raster processing, coordinate reference system transformations, geodatabase extraction and DXF generation.<br><br>![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white) ![GDAL](https://img.shields.io/badge/GDAL-5CAE58?style=flat) ![NetTopologySuite](https://img.shields.io/badge/NetTopologySuite-555555?style=flat) |
-| **Centroid Extractor** | Batch CAD drawing analysis, spatial coordinate extraction, site classification and matching against the UK Renewable Energy Planning Database (REPD).<br><br>![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white) ![AutoCAD](https://img.shields.io/badge/AutoCAD-E8210A?style=flat&logo=autodesk&logoColor=white) |
 
 ## Personal Projects (Closed Source)
 
