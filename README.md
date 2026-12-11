@@ -36,7 +36,7 @@ Published on the [RuneLite Plugin Hub](https://runelite.net/plugin-hub), extendi
 <tr>
 <td width="33%" valign="top" align="center">
 
-#### [Right Click Styler](https://github.com/nuageuk/right-click-styler) &nbsp;&nbsp;&nbsp; [![Installs](https://img.shields.io/endpoint?url=https://api.runelite.net/pluginhub/shields/installs/plugin/right-click-styler)](https://runelite.net/plugin-hub/show/right-click-styler)
+#### [Right Click Styler](https://github.com/nuageuk/right-click-styler) &nbsp;&nbsp; [![Installs](https://img.shields.io/endpoint?url=https://api.runelite.net/pluginhub/shields/installs/plugin/right-click-styler)](https://runelite.net/plugin-hub/show/right-click-styler)
 
 Custom themes, colours, fonts and hover effects for right-click menus, nested submenus and mouse tooltips. Implements custom rendering around client API limitations, with safe native fallback.
 
@@ -45,14 +45,14 @@ Includes Mouse Tooltips integration. Featured in a community showcase.
 </td>
 <td width="33%" valign="top" align="center">
 
-#### [Bank Recall](https://github.com/nuageuk/bank-recall) &nbsp;&nbsp;&nbsp; [![Installs](https://img.shields.io/endpoint?url=https://api.runelite.net/pluginhub/shields/installs/plugin/bank-recall)](https://runelite.net/plugin-hub/show/bank-recall)
+#### [Bank Recall](https://github.com/nuageuk/bank-recall) &nbsp;&nbsp; [![Installs](https://img.shields.io/endpoint?url=https://api.runelite.net/pluginhub/shields/installs/plugin/bank-recall)](https://runelite.net/plugin-hub/show/bank-recall)
 
 Remembers deposited inventory and equipment, with dynamic item highlighting, quantity reconciliation and a dedicated Recall interface. Integrates with existing bank plugins.
 
 </td>
 <td width="33%" valign="top" align="center">
 
-#### [Inventory Animations](https://github.com/nuageuk/inventory-animations) &nbsp;&nbsp;&nbsp; [![Installs](https://img.shields.io/endpoint?url=https://api.runelite.net/pluginhub/shields/installs/plugin/inventory-animations)](https://runelite.net/plugin-hub/show/inventory-animations)
+#### [Inventory Animations](https://github.com/nuageuk/inventory-animations) &nbsp;&nbsp; [![Installs](https://img.shields.io/endpoint?url=https://api.runelite.net/pluginhub/shields/installs/plugin/inventory-animations)](https://runelite.net/plugin-hub/show/inventory-animations)
 
 Customisable inventory and equipment animations, including fades, scaling, stack quantity pulses, gear transitions and potion-draining effects. Preserves native interactions and gameplay responsiveness.
 
